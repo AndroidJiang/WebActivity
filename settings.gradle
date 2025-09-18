@@ -1,0 +1,4 @@
+include ':app'
+
+//include ':OpenPlatformSDK'
+//project(':OpenPlatformSDK').projectDir = new File('../OpenPlatformSDK')

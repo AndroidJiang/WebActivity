@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">语音开放平台Demo</string>
+    <string name="eva_test">This is an example of sentence test.</string>
+    <string name="eva_test_zh">大家好。这是中文篇章评测示例。</string>
+</resources>
