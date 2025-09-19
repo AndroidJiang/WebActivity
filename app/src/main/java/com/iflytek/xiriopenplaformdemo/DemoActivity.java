@@ -12,6 +12,10 @@ import com.iflytek.xiri.app.Feedback;
 import com.iflytek.xiri.scene.ISceneListener;
 import com.iflytek.xiri.scene.Scene;
 import com.iflytek.xiri.scene.SceneInfo;
+import com.tencent.smtt.export.external.TbsCoreSettings;
+import com.tencent.smtt.sdk.QbSdk;
+
+import java.util.HashMap;
 
 /**
  * 页面支持全程SDK测试
@@ -34,6 +38,11 @@ public class DemoActivity extends Activity implements ISceneListener {
         mFeedback = new Feedback(this);
         tvQuery = findViewById(R.id.tv_query);
         tvExecute = findViewById(R.id.tv_execute);
+        // 在调用TBS初始化、创建WebView之前进行如下配置
+        HashMap map = new HashMap();
+        map.put(TbsCoreSettings.TBS_SETTINGS_USE_SPEEDY_CLASSLOADER, true);
+        map.put(TbsCoreSettings.TBS_SETTINGS_USE_DEXLOADER_SERVICE, true);
+        QbSdk.initTbsSettings(map);
         findViewById(R.id.btn_sub_process).setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
@@ -55,13 +64,13 @@ public class DemoActivity extends Activity implements ISceneListener {
 //                startActivity(intent);
 //            }
 //        });
-//        findViewById(R.id.btn_x5web_demo).setOnClickListener(new View.OnClickListener() {
-//            @Override
-//            public void onClick(View v) {
-//                Intent intent = new Intent(DemoActivity.this, X5WebActivity.class);
+        findViewById(R.id.btn_x5web_demo).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+//                Intent intent = new Intent(DemoActivity.this, X5WebActivity_Fixed.class);
 //                startActivity(intent);
-//            }
-//        });
+            }
+        });
         findViewById(R.id.btn_system_web_demo).setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
@@ -69,17 +78,21 @@ public class DemoActivity extends Activity implements ISceneListener {
                 startActivity(intent);
             }
         });
-        if (mSceneInfo == null) {
-            mSceneInfo = new SceneInfo("com.iflytek.xiri2.MyScene");
-            mSceneInfo.putKeywords("xn", "新年到，祝你心情日新月异，一切顺顺利利");
-            mSceneInfo.putKeywords("ls", "6-4");
-            mSceneInfo.putKeywords("ls2", "6减4");
-            mSceneInfo.putKeywords("cctv", "CCTV-1");
-//            mSceneInfo.putKeywords("xn2", "新年到，祝你心情日新月异");
-//            mSceneInfo.putKeywords("zn", "祝你心情日新月异");
-//            mSceneInfo.putKeywords("xnd", "^新年到了");
-//            mSceneInfo.putKeywords("xyj", "西游记之三打白骨精");
-        }
+        findViewById(R.id.btn_agent_web_demo).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent = new Intent(DemoActivity.this, AgentActivity.class);
+                startActivity(intent);
+            }
+        });
+        findViewById(R.id.btn_ax5new_demo).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent = new Intent(DemoActivity.this, X5NewActivity.class);
+                startActivity(intent);
+            }
+        });
+
 
     }
 

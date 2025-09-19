@@ -41,7 +41,7 @@ public class SystemWebActivity extends Activity {
     private TextView mTvTitle;
     private ProgressBar mProgressBar;
 
-    private static final String DEFAULT_URL = "https://h5.play.cn";
+    private static final String DEFAULT_URL = "https://zp.jsitv.net:1443/medium/orderservice/productSelect?spID=20230004&content=xQGqyYNiQudKWGnEIFxsR%2BE6dfkN7Kwd%2BlMmiWPzpr6AwXPruptUrzc0HBADkioZpvk1TaFKt%2BUWFLebMUUTqXHHzp2Raef9ZqWiZytU9Woz503RCb0euZtoHv7zDGWYKvQveaBZj3fWW4hZgr7n57IEZxaG6Df1lnm75b17WSs%3D";
 
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState) {

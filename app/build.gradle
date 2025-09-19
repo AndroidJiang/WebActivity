@@ -1,14 +1,14 @@
 apply plugin: 'com.android.application'
 android {
     compileSdkVersion 33
-    buildToolsVersion '29.0.2'
     defaultConfig {
         applicationId "com.iflytek.xiriopenplaformdemo"
         minSdkVersion 19
-        targetSdkVersion 28
+        targetSdkVersion 33
         versionCode 12
         versionName "1.2"
         testInstrumentationRunner "android.support.test.runner.AndroidJUnitRunner"
+        ndk{abiFilters "armeabi"}
     }
     buildTypes {
         release {
@@ -25,12 +25,15 @@ android {
 }
 
 dependencies {
-//    implementation fileTree(include: ['*.jar'], dir: 'libs')
+    implementation fileTree(dir: 'libs', include: ['*.jar', '*.aar'])
     implementation 'androidx.appcompat:appcompat:1.2.0'
 //    implementation project(':OpenPlatformSDK')
-    implementation(name: 'OpenPlatformSDK-release', ext: 'aar')
+//    implementation(name: 'OpenPlatformSDK-release', ext: 'aar')
     implementation 'org.greenrobot:eventbus:3.1.1'
-    // 腾讯X5 WebView
-    implementation 'com.tencent.tbs.tbssdk:sdk:43903'
+    // AgentWeb - 强大的WebView库
+    implementation 'io.github.justson:agentweb-core:v5.1.1-androidx'
+    implementation 'io.github.justson:agentweb-filechooser:v5.1.1-androidx' // 文件选择器支持
     implementation 'com.google.android.material:material:1.3.0-alpha02'
+    implementation 'com.tencent.tbs:tbssdk:44286'
+
 }

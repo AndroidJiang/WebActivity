@@ -12,6 +12,7 @@
     <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
     <uses-permission android:name="android.permission.READ_PHONE_STATE" />
     <uses-permission android:name="android.permission.WRITE_SETTINGS" />
+
     <application
         android:name=".MyApp"
         android:allowBackup="false"
@@ -45,12 +46,19 @@
         <activity android:name=".TtsActivity" 
             android:label="TTS语音合成演示"
             android:screenOrientation="portrait" />
-        <activity android:name=".X5WebActivity"
+        <activity android:name=".X5WebActivity_Fixed"
             android:label="X5 WebView演示"
             android:hardwareAccelerated="true"
             android:screenOrientation="portrait" />
         <activity android:name=".SystemWebActivity"
             android:configChanges="keyboardHidden|orientation|locale|screenSize|uiMode"
-            android:windowSoftInputMode="stateVisible"/>
+            />
+        <activity android:name=".AgentActivity"
+            android:configChanges="keyboardHidden|orientation|locale|screenSize|uiMode"
+           />
+        <activity android:name=".X5NewActivity"
+            android:configChanges="keyboardHidden|orientation|locale|screenSize|uiMode"
+            />
+
     </application>
 </manifest>

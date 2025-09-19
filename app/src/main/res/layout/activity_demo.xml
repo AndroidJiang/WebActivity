@@ -10,7 +10,7 @@
         android:layout_weight="1"
         android:layout_height="wrap_content"
         android:textColor="#ffffff"
-        android:textSize="24sp"
+        android:textSize="24sp" android:visibility="gone"
         android:text="注册场景信息"
         />
     <LinearLayout
@@ -21,28 +21,40 @@
         <Button
             android:id="@+id/btn_main_process"
             android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
+            android:layout_height="wrap_content" android:visibility="gone"
             android:text="调转测试页面（主进程）" />
         <Button
             android:id="@+id/btn_sub_process"
             android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
+            android:layout_height="wrap_content" android:visibility="gone"
             android:text="调转测试页面（子进程）" />
         <Button
             android:id="@+id/btn_tts_demo"
             android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
+            android:layout_height="wrap_content" android:visibility="gone"
             android:text="TTS语音合成演示" />
         <Button
             android:id="@+id/btn_x5web_demo"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:visibility="gone"
             android:text="X5 WebView演示" />
         <Button
             android:id="@+id/btn_system_web_demo"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="系统 WebView演示" />
+        <Button
+            android:id="@+id/btn_agent_web_demo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="AgentWeb演示" />
+
+        <Button
+            android:id="@+id/btn_ax5new_demo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="x5new演示" />
     </LinearLayout>
     <TextView
         android:id="@+id/tv_execute"
@@ -50,7 +62,7 @@
         android:layout_weight="1"
         android:layout_height="wrap_content"
         android:textColor="#ffffff"
-        android:textSize="24sp"
+        android:textSize="24sp" android:visibility="gone"
         android:text="执行场景信息结果"
         />
 
